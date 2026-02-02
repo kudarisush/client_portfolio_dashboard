@@ -1,0 +1,27 @@
+import {Client} from "./types";
+
+export const MOCK_DATA: Client[] = [
+{ id: '1', name: 'Alpha Corp', industry: 'Finance', assets: 500000, isHighRisk: false },
+{ id: '2', name: 'Beta Tech', industry: 'Tech', assets: 1200000, isHighRisk: true },
+{ id: '3', name: 'Gamma Health', industry: 'Healthcare', assets: 300000, isHighRisk: false },
+{ id: '4', name: 'Delta Ventures', industry: 'Finance', assets: 2450000, isHighRisk: false },
+{ id: '5', name: 'Epsilon AI', industry: 'Tech', assets: 75000, isHighRisk: true },
+{ id: '6', name: 'Zeta MedTech', industry: 'Healthcare', assets: 890000, isHighRisk: true },
+{ id: '7', name: 'Eta Capital', industry: 'Finance', assets: 4200000, isHighRisk: true },
+{ id: '8', name: 'Theta Software', industry: 'Tech', assets: 610000, isHighRisk: false },
+{ id: '9', name: 'Iota Genomics', industry: 'Healthcare', assets: 150000, isHighRisk: false },
+{ id: '10', name: 'Kappa Fintech', industry: 'Finance', assets: 950000, isHighRisk: false },
+{ id: '11', name: 'Lambda Logistics', industry: 'Tech', assets: 3200000, isHighRisk: false },
+{ id: '12', name: 'Mu Nutrition', industry: 'Healthcare', assets: 45000, isHighRisk: true },
+{ id: '13', name: 'Nu Wealth Management', industry: 'Finance', assets: 8100000, isHighRisk: false },
+{ id: '14', name: 'Xi Cyber Security', industry: 'Tech', assets: 1500000, isHighRisk: false },
+{ id: '15', name: 'Omicron Pharma', industry: 'Healthcare', assets: 2200000, isHighRisk: false },
+{ id: '16', name: 'Pi Payment Systems', industry: 'Finance', assets: 670000, isHighRisk: true },
+{ id: '17', name: 'Rho Robotics', industry: 'Tech', assets: 430000, isHighRisk: true },
+{ id: '18', name: 'Sigma Surgical', industry: 'Healthcare', assets: 1100000, isHighRisk: false },
+{ id: '19', name: 'Tau Trading Group', industry: 'Finance', assets: 5400000, isHighRisk: false },
+{ id: '20', name: 'Upsilon Cloud Services', industry: 'Tech', assets: 2800000, isHighRisk: false },
+{ id: '21', name: 'Solaris Renewables', industry: 'Energy', assets: 4500000, isHighRisk: false },
+{ id: '22', name: 'GridLock Power', industry: 'Energy', assets: 1250000, isHighRisk: true },
+{ id: '23', name: 'Windward Systems', industry: 'Energy', assets: 3100000, isHighRisk: false },
+];

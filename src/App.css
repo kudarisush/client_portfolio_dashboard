@@ -36,3 +36,14 @@
     transform: rotate(360deg);
   }
 }
+
+.container {
+  display: grid;
+  grid-template-columns: 200px 150px 150px 200px 120px;
+  background-color: #7cbff3;
+  padding: 10px;
+}
+
+.header {
+  font-size: 22px;
+}
